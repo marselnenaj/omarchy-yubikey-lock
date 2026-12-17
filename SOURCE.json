@@ -4,8 +4,9 @@
   "sourceDirectory": "plugins/yubikey.lock",
   "sha256": {
     "manifest.json": "37726764e76bcab9a860b0f01d2adf8bcbc6e49ca976506d23f13a225bac4f22",
-    "Service.qml": "de8a381bc39517131fb78bb2799734bd3ae6e3faeff76745add10f2fcc639545",
+    "Service.qml": "6d707ac5345fe0f3cf12e439f2b5be4dff0a9ad2d04c153d4bf8cec39b48f882",
     "LockView.qml": "261014260c0cdb760a8af2e9cee8d0f76b1ac48e335e62c28e89726f6295ace6",
+    "LockHelpers.js": "dd625135406eb2732747d65ecc00778bf516c5de1fe7681109dd983eeaa45e3e",
     "Translations.qml": "cf565bf9301bee026b0177c353c8fa8ca0a0277a9a9812a2838e2147c38f55ef",
     "Locale.js": "817da8fc3185c7c09e36d1d18fe0099be6f9af7dfb9aa7eecf6ed14d90727ea0",
     "i18n/ar.json": "ca7dafe3ca883a87b276803ce0b4c86ee5eadc6c23395dcceab6a8da04406eb9",
@@ -60,5 +61,6 @@
     "i18n/vi.json": "39609c736b4e8cc4d7128246f3f4458e9c03c1fc0fba213d8cc361759fb8b74a",
     "i18n/zh-CN.json": "9addd28ed39ae42e49b7468a3745477c5c79f675db501a4e8ea8e1771949baef",
     "i18n/zh-TW.json": "3a8566f28fc676936aa0cb4aa235acb6f073174bcd009562b047e95902542cf6"
-  }
+  },
+  "commit": "a1af9a593fa2a48435c57a31ea63f554f3b60311"
 }

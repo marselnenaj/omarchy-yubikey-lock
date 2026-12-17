@@ -17,7 +17,6 @@ code that runs inside the shell; review it before enabling it.
 
 The lock needs the shell's existing `omarchy-lock-password` PAM service. For key
 unlock it also needs `omarchy-lock-fido2` and a central enrollment mapping.
-Polkit needs the matching key authentication rule in `/etc/pam.d/polkit-1`.
 [Guided setup and recovery](https://github.com/marselnenaj/omarchy-yubikey/blob/v0.6.5/docs/install.md) configures those
 pieces with backups. Installing this plugin alone does not alter PAM or enroll
 a key, and it does not install the optional Keyring helper.

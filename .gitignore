@@ -1,0 +1,16 @@
+*.bak
+*.bak.*
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+.env
+.env.*
+__pycache__/
+node_modules/
+*.key
+*.pem
+password.json
+fido2
+u2f_keys

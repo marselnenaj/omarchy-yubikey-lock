@@ -1,0 +1,40 @@
+name: Checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install QML syntax linter
+        run: sudo apt-get update && sudo apt-get install -y qtdeclarative5-dev-tools
+      - name: Verify SOURCE.json hashes, manifest, and i18n JSON
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+
+          manifest = json.loads(Path("manifest.json").read_text())
+          assert manifest["id"] == "yubikey.lock"
+          assert manifest["entryPoints"]["service"] == "Service.qml"
+
+          source = json.loads(Path("SOURCE.json").read_text())
+          assert source["sha256"], "empty SOURCE.json sha256 map"
+          for filename, expected in source["sha256"].items():
+              actual = hashlib.sha256(Path(filename).read_bytes()).hexdigest()
+              assert actual == expected, f"SHA-256 mismatch for {filename}: {actual} != {expected}"
+
+          for path in sorted(Path("i18n").glob("*.json")):
+              json.loads(path.read_text())
+          print(f"Verified {len(source['sha256'])} SOURCE.json checksums and i18n catalogs.")
+          PY
+      - name: Lint QML syntax
+        run: qmllint Service.qml LockView.qml Translations.qml
+      - name: Run lock-screen auth and shell-safety tests
+        run: node --test tests/lock-auth.test.cjs
