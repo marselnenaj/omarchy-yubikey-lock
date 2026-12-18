@@ -1,13 +1,14 @@
 {
   "repository": "https://github.com/marselnenaj/omarchy-yubikey",
-  "ref": "v0.6.6",
+  "ref": "v0.6.7",
   "sourceDirectory": "plugins/yubikey.lock",
   "sha256": {
-    "Locale.js": "817da8fc3185c7c09e36d1d18fe0099be6f9af7dfb9aa7eecf6ed14d90727ea0",
-    "LockHelpers.js": "dd625135406eb2732747d65ecc00778bf516c5de1fe7681109dd983eeaa45e3e",
+    "manifest.json": "6c15f1d4cd2613cb4b80f27064aa7933425fbabf26363219c3d820620581a9a9",
+    "Service.qml": "b69e8c92b52ab3d671a51804b20853ad0ffccd786c62de46d4650c7d0191c12a",
     "LockView.qml": "261014260c0cdb760a8af2e9cee8d0f76b1ac48e335e62c28e89726f6295ace6",
-    "Service.qml": "6d707ac5345fe0f3cf12e439f2b5be4dff0a9ad2d04c153d4bf8cec39b48f882",
+    "LockHelpers.js": "282ea3a7ebef744e6797eadc4bd9c5a24f5a499a1cf68518c889f6778b3a0fae",
     "Translations.qml": "cf565bf9301bee026b0177c353c8fa8ca0a0277a9a9812a2838e2147c38f55ef",
+    "Locale.js": "817da8fc3185c7c09e36d1d18fe0099be6f9af7dfb9aa7eecf6ed14d90727ea0",
     "i18n/ar.json": "ca7dafe3ca883a87b276803ce0b4c86ee5eadc6c23395dcceab6a8da04406eb9",
     "i18n/bg.json": "6ee3cbfe232a372932263ab518bae55c24491a4f50ce59dfe62b4e8073556d2b",
     "i18n/bn.json": "854b2a07c18a95c95f0efe0c0809b118d596cadea2ac94bb04666ce8dde44548",
@@ -59,8 +60,6 @@
     "i18n/uz.json": "519b36a7726a23d58a1ed2dde0af2b87e36f0b77ef8c31863fdf21b2c77b44a5",
     "i18n/vi.json": "39609c736b4e8cc4d7128246f3f4458e9c03c1fc0fba213d8cc361759fb8b74a",
     "i18n/zh-CN.json": "9addd28ed39ae42e49b7468a3745477c5c79f675db501a4e8ea8e1771949baef",
-    "i18n/zh-TW.json": "3a8566f28fc676936aa0cb4aa235acb6f073174bcd009562b047e95902542cf6",
-    "manifest.json": "b25ae22a31dd7b8ded713e0059ec03fab6358f9a1127fc6371388eaa08d2222c"
-  },
-  "commit": "a1af9a593fa2a48435c57a31ea63f554f3b60311"
+    "i18n/zh-TW.json": "3a8566f28fc676936aa0cb4aa235acb6f073174bcd009562b047e95902542cf6"
+  }
 }
