@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/marselnenaj/omarchy-yubikey",
-  "ref": "v0.6.7",
+  "ref": "v0.6.8",
   "sourceDirectory": "plugins/yubikey.lock",
   "sha256": {
-    "manifest.json": "6c15f1d4cd2613cb4b80f27064aa7933425fbabf26363219c3d820620581a9a9",
-    "Service.qml": "b69e8c92b52ab3d671a51804b20853ad0ffccd786c62de46d4650c7d0191c12a",
+    "manifest.json": "88cdace4f9e2944b2be10477d24d9fdc107d88fcb84d1d9fdf1e149b24023727",
+    "Service.qml": "16e6e3be7e6eed30fc4a547b9275ac7a5a981e70f94714509feefe9c9c8fadaa",
     "LockView.qml": "261014260c0cdb760a8af2e9cee8d0f76b1ac48e335e62c28e89726f6295ace6",
-    "LockHelpers.js": "282ea3a7ebef744e6797eadc4bd9c5a24f5a499a1cf68518c889f6778b3a0fae",
+    "LockHelpers.js": "939988c6fb7ddb94ae6de3322818946d8e9e25072d0c4e1f03304f551c4b89ae",
     "Translations.qml": "cf565bf9301bee026b0177c353c8fa8ca0a0277a9a9812a2838e2147c38f55ef",
     "Locale.js": "817da8fc3185c7c09e36d1d18fe0099be6f9af7dfb9aa7eecf6ed14d90727ea0",
     "i18n/ar.json": "ca7dafe3ca883a87b276803ce0b4c86ee5eadc6c23395dcceab6a8da04406eb9",

@@ -15,7 +15,7 @@ reproduction with synthetic data. Never include enrolled credential mappings,
 encrypted password stores, real secrets or unredacted logs.
 
 For the current assumptions and limitations, read
-[the security model](https://github.com/marselnenaj/omarchy-yubikey/blob/v0.6.7/docs/security-model.md).
+[the security model](https://github.com/marselnenaj/omarchy-yubikey/blob/v0.6.8/docs/security-model.md).
 
 ## Dependency maintenance
 
